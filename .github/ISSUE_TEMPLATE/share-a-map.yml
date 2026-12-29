@@ -1,0 +1,38 @@
+name: Share a map
+description: Offer a map you made for the in-game catalog
+title: "Map: "
+labels: [new-map]
+body:
+  - type: input
+    id: title
+    attributes: { label: Map name }
+    validations: { required: true }
+  - type: input
+    id: author
+    attributes: { label: Name to credit }
+    validations: { required: true }
+  - type: input
+    id: download
+    attributes: { label: "Download link (.zip)", description: "An https link we can download from." }
+    validations: { required: true }
+  - type: input
+    id: proof
+    attributes: { label: Where people can see it is yours, description: "For example your map's page, with a link to this issue added." }
+    validations: { required: true }
+  - type: dropdown
+    id: made_with
+    attributes:
+      label: "How was it made?"
+      options: [Only with tools and assets I own or may share, With the Black Ops III Mod Tools or its assets]
+    validations: { required: true }
+  - type: textarea
+    id: description
+    attributes: { label: Short description }
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Permission
+      options:
+        - { label: "I made this map, or everyone who made it agrees to this.", required: true }
+        - { label: "The game may host it, and players may download and play it for free, until I ask for it to be taken down.", required: true }
+        - { label: "It has no music, models or other work that I am not allowed to share.", required: true }

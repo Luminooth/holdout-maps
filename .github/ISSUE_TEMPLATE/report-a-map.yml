@@ -1,0 +1,13 @@
+name: Report a map
+description: A map that is broken, unsafe, or listed without permission
+title: "Report: "
+labels: [report]
+body:
+  - type: input
+    id: map
+    attributes: { label: "Which map?" }
+    validations: { required: true }
+  - type: textarea
+    id: problem
+    attributes: { label: "What is wrong?" }
+    validations: { required: true }
